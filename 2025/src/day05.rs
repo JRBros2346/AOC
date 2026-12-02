@@ -12,10 +12,7 @@ fn main() {
         .collect::<Vec<_>>();
     fresh.sort_unstable_by_key(|k| (*k.start(), *k.end()));
     let fresh: Vec<RangeInclusive<usize>> = fresh.into_iter().fold(vec![], |mut fresh, range| {
-        if let Some(last) = fresh.last()
-            && last.end() >= range.start()
-        {
-            let last = fresh.pop().unwrap();
+        if let Some(last) = fresh.pop_if(|last| last.end() >= range.start()) {
             fresh.push(*last.start()..=*last.end().max(range.end()));
             return fresh;
         }
