@@ -120,6 +120,6 @@ impl<'a> Parser<'a> {
 
 fn main() {
     let input = include_str!("input/day12.txt").trim();
-    println!("{:?}", Parser::new(input).parse(false));
-    println!("{:?}", Parser::new(input).parse(true));
+    println!("{:?}", Parser::new(input).parse(false).0);
+    println!("{:?}", Parser::new(input).parse(true).0);
 }
