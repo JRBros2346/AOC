@@ -1,0 +1,46 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "day01-2026"
+path = "src/day01.rs"
+
+[[bin]]
+name = "day02-2026"
+path = "src/day02.rs"
+
+[[bin]]
+name = "day03-2026"
+path = "src/day03.rs"
+
+# [[bin]]
+# name = "day04-2026"
+# path = "src/day04.rs"
+#
+# [[bin]]
+# name = "day05-2026"
+# path = "src/day05.rs"
+#
+# [[bin]]
+# name = "day06-2026"
+# path = "src/day06.rs"
+#
+# [[bin]]
+# name = "day07-2026"
+# path = "src/day07.rs"
+#
+# [[bin]]
+# name = "day08-2026"
+# path = "src/day08.rs"
+#
+# [[bin]]
+# name = "day09-2026"
+# path = "src/day09.rs"
+#
+# [[bin]]
+# name = "day10-2026"
+# path = "src/day10.rs"
